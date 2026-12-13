@@ -3,7 +3,8 @@ kind: Component
 metadata:
   name: "my-demo-app"
   annotations:
-    github.com/project-slug: <your-github-username-here>/my-demo-app
+    github.com/project-slug: cyberbob61/backstage
+    github.com/user: 'cyberbob61'
 spec:
   type: service
   owner: user:default/guest
